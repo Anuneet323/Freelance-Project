@@ -1,0 +1,584 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "email": "sarmishthachauhan129@gmail.com",
+      "password": "$2a$10$LEmlcL6RgnQUCnwwQKFKy.XFsB9qIY2PpYS4pHi16CxEDptwqJYuW",
+      "role": "admin",
+      "createdAt": "2026-08-04T13:56:48.745Z",
+      "updatedAt": "2026-08-05T06:00:18.237Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1",
+      "title": "Neo Classical Residence ",
+      "slug": "Neo Classical Residence",
+      "coverImage": "/uploads/1785858048132_e1.jpeg",
+      "images": [
+        "/uploads/1785858710042_image.jpeg",
+        "/uploads/1785858709979_image__2_.jpeg",
+        "/uploads/1785858709769_imag.jpeg",
+        "/uploads/1785858709922_image__4_.jpeg",
+        "/uploads/1785858048132_e1.jpeg",
+        "/uploads/1785858709861_image__6_.jpeg",
+        "/uploads/1785858709825_image__7_.jpeg",
+        "/uploads/1785858709795_image__8_.jpeg"
+      ],
+      "description": "A luxurious neoclassical residence designed to embody timeless elegance through balanced proportions, grand architectural elements, and refined craftsmanship. The residence seamlessly blends classical aesthetics with modern living, offering spacious interiors, expansive terraces, and a sophisticated outdoor experience.",
+      "details": {
+        "location": "Pune ,maharashtra India ",
+        "year": "2025",
+        "client": "Govind Prasad Sahu",
+        "siteArea": "",
+        "builtArea": "37,545 sq ft ",
+        "status": "Completed",
+        "buildingType": "Residential",
+        "area": "350 sqm"
+      },
+      "concept": "The design draws inspiration from classical European architecture, emphasizing symmetry, monumental scale, and rich architectural detailing. A prominent double-height entrance framed by elegant columns and ornamental pediments establishes a strong visual identity, while arched openings, continuous cornices, and layered balconies create depth and rhythm across the façade. Carefully integrated landscaped terraces soften the built form, allowing nature to complement the grandeur of the architecture.",
+      "process": "The project was developed with a focus on proportion, hierarchy, and functionality. Space planning prioritizes natural daylight, cross ventilation, and seamless circulation while maintaining visual symmetry. High-quality materials, detailed mouldings, custom railings, and premium exterior finishes were selected to enhance durability and timeless appeal. Lighting was strategically incorporated to accentuate architectural details and create an elegant night-time presence.",
+      "materials": [
+        "Natural Stone Cladding",
+        "Textured Exterior Paint",
+        "Decorative Cornices & Mouldings",
+        "Wrought Iron Railings",
+        "Premium Wooden Doors",
+        "Powder-Coated Aluminium Windows",
+        "Granite Staircases",
+        "Landscape Planters",
+        "Exterior Architectural Lighting",
+        "Exposed Concrete Paving"
+      ],
+      "journey": "The construction demanded meticulous execution of classical architectural details, including custom cornices, decorative pediments, column capitals, and precision-crafted mouldings. Continuous coordination between architects, structural consultants, and skilled craftsmen ensured that the intricate façade elements and expansive terraces were executed with exceptional accuracy while maintaining structural integrity and long-term performance.",
+      "drawings": [
+        "/uploads/1785859086817_Mr.G1.png",
+        "/uploads/1785859086849_Mr.G2.png",
+        "/uploads/1785859086887_Mr.G3.png",
+        "/uploads/1785859141581_3232.png",
+        "/uploads/1785859729348_electricallayou.jpeg"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 1,
+      "seo": {
+        "title": "The Monolith House | Kyoto Minimalist Architecture",
+        "description": "A minimalist concrete residence designed to blend into the hills of Kyoto, featuring on-site board-formed concrete and traditional wood screens.",
+        "keywords": [
+          "minimalist house",
+          "kyoto architecture",
+          "concrete residence",
+          "japanese design"
+        ]
+      },
+      "updatedAt": "2026-08-04T16:10:19.899Z"
+    },
+    {
+      "id": "proj_2",
+      "title": "Downtown Davie",
+      "slug": "downtown-davie",
+      "coverImage": "/uploads/1785869895718_w.jpeg",
+      "images": [
+        "/uploads/1785869895718_w.jpeg",
+        "/uploads/1785870195807_7.png"
+      ],
+      "description": "Comprehensive BIM model of a mixed-use residential complex developed in Revit, featuring coordinated planning, construction documentation, elevations, sections, and high-quality 3D visualization.",
+      "details": {
+        "location": "FLORIDA, USA",
+        "year": "2025",
+        "client": "Downtown Davie",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Commercial",
+        "area": "1,800 sqm"
+      },
+      "concept": "Designed with repetitive modular planning, efficient circulation, and Mediterranean-inspired architecture, the project emphasizes functionality, constructability, and coordinated BIM workflows.",
+      "process": "Developed parametric BIM families, established levels and grids, produced coordinated floor plans, elevations, sections, schedules, and Enscape visualizations following BIM documentation standards.",
+      "materials": [
+        "Stucco Finish",
+        "Brick Cladding,",
+        "Terracotta Roof Tiles",
+        "Aluminum Windows, Glass Panels,",
+        "Concrete Structure, Ceramic Tiles, Timber Doors, Enscape Rendering."
+      ],
+      "journey": "Prepared construction-ready documentation with coordinated architectural elements, material detailing, and clash-free modeling to support accurate execution and streamlined project delivery.",
+      "drawings": [
+        "/uploads/1785870209342_5.png",
+        "/uploads/1785870209384_6.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 5,
+      "seo": {
+        "title": "Slab & Timber Pavilions | Oregon Forest Retreat",
+        "description": "A premium eco-resort centering on heavy timber structures, structural glass facades, and geothermal hot springs integration.",
+        "keywords": [
+          "timber pavilion",
+          "eco resort",
+          "oregon architecture",
+          "forest wellness"
+        ]
+      },
+      "updatedAt": "2026-08-04T19:03:58.217Z"
+    },
+    {
+      "id": "proj_3",
+      "title": "A contemporary landscape design",
+      "slug": "a-contemporary-landscape-design",
+      "coverImage": "/uploads/1785869478265_11.jpeg",
+      "images": [
+        "/uploads/1785869301135_32.png"
+      ],
+      "description": "A contemporary landscape design focused on recreation, relaxation, and ecological balance, integrating green spaces, pedestrian pathways, seating areas, water features, and community gathering zones.",
+      "details": {
+        "location": "Raipur ,CG , india ",
+        "year": "2024",
+        "client": "Ramesh Kapil ",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Landscape",
+        "area": "8,500 sqm"
+      },
+      "concept": "The design creates a seamless connection between nature and users through curvilinear pathways, open lawns, gazebos, activity spaces, and layered plantation, promoting wellness, social interaction, and environmental sustainability.",
+      "process": "The master plan emphasizes efficient circulation, native planting, sustainable hardscape materials, integrated drainage, and functional zoning to enhance usability, biodiversity, and long-term maintenance",
+      "materials": [
+        "Natural Stone Paving",
+        "Cobblestone",
+        "Exposed Concrete",
+        "Wooden Decking",
+        "Pergola Timber",
+        "Lawn Grass",
+        "Native Trees, Shrubs, Ornamental Plants,",
+        "Water Feature",
+        "Decorative Pebbles",
+        "Landscape Lighting."
+      ],
+      "journey": "Executed with coordinated earthwork, paving, landscape grading, irrigation planning, structural gazebos, water features, and carefully selected softscape elements to create a durable and inviting public environment.",
+      "drawings": [
+        "/uploads/1785869315685_33.png",
+        "/uploads/1785869315645_34.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 3,
+      "seo": {
+        "title": "Oculus Ecology Tower | Sustainable Timber Skyscraper Concept",
+        "description": "A visionary vertical community in Berlin, integrating mass timber structure and passive thermodynamic atrium design.",
+        "keywords": [
+          "mass timber skyscraper",
+          "berlin architecture concept",
+          "green tower",
+          "passive design"
+        ]
+      },
+      "updatedAt": "2026-08-04T19:04:08.942Z"
+    },
+    {
+      "id": "proj_1785867557503",
+      "title": "Zenith Commercial Hub",
+      "slug": "zenith-commercial-hub",
+      "coverImage": "/uploads/1785866729712_commercial.png",
+      "images": [
+        "/uploads/1785867407901_WhatsApp_Image_2026-08-04_at_2.04.25_PM__2_.jpeg",
+        "/uploads/1785867407968_WhatsApp_Image_2026-08-04_at_2.04.25_PM.jpeg",
+        "/uploads/1785867407933_WhatsApp_Image_2026-08-04_at_2.04.25_PM__1_.jpeg"
+      ],
+      "description": "A contemporary mixed-use commercial tower designed to accommodate retail, corporate offices, and serviced accommodation within a single integrated development. The project maximizes usable floor area through efficient planning while creating a strong urban presence with a modern façade featuring vertical fins, glazed curtain walls, and premium material finishes. The basement parking, spacious showroom, flexible office layouts, and upper hospitality floors make the building suitable for diverse commercial operations.",
+      "details": {
+        "location": "Noida ,uttar pradesh ,India ",
+        "year": "2025",
+        "client": "LALMATI DEVELOPERS ",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Commercial",
+        "area": ""
+      },
+      "concept": "The architectural concept is driven by the idea of creating a landmark commercial destination that balances functionality with a distinctive visual identity. The podium houses large-span showroom spaces with expansive glazing to maximize visibility and daylight, while upper office floors provide flexible, column-efficient workspaces that can accommodate multiple tenants. The hospitality floors are planned with well-ventilated guest rooms arranged along a central circulation spine, ensuring operational efficiency and occupant comfort. Vertical façade fins, textured stone cladding, wood-finish panels, and a central glazed atrium establish a contemporary architectural language while reducing solar gain and enhancing the building's visual rhythm.",
+      "process": "The planning process focused on optimizing circulation, accessibility, and commercial efficiency. Separate vehicular and pedestrian movement was maintained through a dedicated basement parking system, central lobby, multiple lifts, and staircase cores. Modular office layouts were developed to provide flexibility for future tenant customization, while upper hospitality floors were designed with standardized room modules for efficient construction and operations. The façade integrates high-performance glazing, vertical shading elements, durable exterior finishes, and energy-efficient lighting to improve environmental performance and reduce maintenance.",
+      "materials": [
+        "High Performance Curtain Glass",
+        "Aluminium Composite Panels (ACP)",
+        "Natural Stone Cladding",
+        "Wood Finish HPL Panels",
+        "Textured Exterior Paint",
+        "Powder-Coated Aluminium Windows",
+        "Aluminium Vertical Fins",
+        "Toughened Glass Entrance",
+        "Granite Flooring",
+        "Anti-Skid Basement Flooring",
+        "Stainless Steel Railings",
+        "LED Architectural Façade Lighting",
+        "Gypsum False Ceiling",
+        "Vitrified Floor Tiles",
+        "Landscape Planting"
+      ],
+      "journey": "Construction was executed using a reinforced concrete framed structural system with carefully coordinated service cores and vertical circulation. The basement was designed to accommodate vehicle parking with efficient ramp access and maneuvering space. Large-span showroom floors required accurate structural coordination to minimize internal columns and maximize leasable space. The upper office and hospitality levels were constructed using repetitive floor modules, allowing faster execution and better quality control. The façade installation involved aluminium glazing systems, ACP/stone cladding, decorative vertical fins, and integrated architectural lighting to achieve the intended contemporary appearance.",
+      "drawings": [
+        "/uploads/1785867455393_c1.png",
+        "/uploads/1785867455446_c2.png",
+        "/uploads/1785867455492_c3.png",
+        "/uploads/1785867455524_c5.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 2,
+      "createdAt": "2026-08-04T18:19:17.503Z",
+      "updatedAt": "2026-08-04T19:04:15.631Z"
+    },
+    {
+      "id": "proj_1785868563452",
+      "title": "NEW LIFE HEALTH CARE ",
+      "slug": "new-life-health-care",
+      "coverImage": "/uploads/1785868030510_EL.jpeg",
+      "images": [
+        "/uploads/1785868030510_EL.jpeg",
+        "/uploads/1785868526841_p-10.png"
+      ],
+      "description": "A 200-bed multispeciality hospital designed around healing, efficiency, and sustainability, integrating patient care, clinical services, and landscaped courtyards within a contemporary healthcare campus.",
+      "details": {
+        "location": "BHOPAL , MP ",
+        "year": "2026",
+        "client": "Mr. ABDUL GANI ",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Hospitality",
+        "area": ""
+      },
+      "concept": "The design revolves around interconnected courtyards, daylight-filled corridors, and modular healthcare blocks that enhance patient well-being, operational efficiency, and natural ventilation while ensuring functional zoning.",
+      "process": "Planning emphasizes evidence-based healthcare design with clear departmental zoning, modular floor planning, optimized circulation, and sustainable strategies including passive ventilation, green courtyards, and smart building systems.",
+      "materials": [
+        "Exposed Brick,",
+        "Sandstone Cladding",
+        "RCC Frame",
+        "Curtain Glass",
+        "Aluminium Windows",
+        "Anti-Skid Vitrified Tiles",
+        "Granite Flooring",
+        "Acoustic Ceilings",
+        "Stainless Steel Railings",
+        "Green Landscaping",
+        "Skylights,",
+        "LED Architectural Lighting."
+      ],
+      "journey": "Developed using an RCC structural system with brick façade, landscaped healing spaces, modular construction techniques, and coordinated MEP planning to support modern hospital operations and future adaptability.",
+      "drawings": [
+        "/uploads/1785868538404_p-11.png",
+        "/uploads/1785868538364_p-12.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 4,
+      "createdAt": "2026-08-04T18:36:03.452Z",
+      "updatedAt": "2026-08-04T19:04:20.681Z"
+    },
+    {
+      "id": "proj_1785870569167",
+      "title": "HUNTERS POINT SHIPYARD BLOCK 52 AND 54",
+      "slug": "hunters-point-shipyard-block-52-and-54",
+      "coverImage": "/uploads/1785870411231_T.jpeg",
+      "images": [
+        "/uploads/1785870535649_T.jpeg"
+      ],
+      "description": "Performed multidisciplinary BIM coordination and clash detection using Autodesk Navisworks to identify, analyze, and resolve conflicts between Architectural, Structural, Mechanical, and Electrical models. Generated detailed clash reports and improved overall model coordination before construction.",
+      "details": {
+        "location": "",
+        "year": "2025",
+        "client": "HUNTERS POINT SHIPYARD BLOCK 52 AND 54",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Commercial",
+        "area": ""
+      },
+      "concept": "The project emphasizes collaborative BIM workflows by integrating Architectural, Structural, MEP, and Electrical disciplines into a federated model. Clash detection ensured design accuracy, minimized on-site conflicts, and enhanced constructability through coordinated model reviews.",
+      "process": "Imported and federated Revit discipline models into Navisworks.\nExecuted clash tests between AR–ME, AR–ST, ME–ST, and ST–EL models.\nConfigured clash tolerances (25 mm), categorized clashes, and generated reports.\nReviewed clash viewpoints, assigned issues, and coordinated design revisions.\nValidated resolved clashes through iterative coordination cycles.",
+      "materials": [],
+      "journey": "Conducted clash detection during pre-construction coordination to eliminate interferences before execution. Produced HTML clash reports with issue tracking, reducing rework, improving installation sequencing, and supporting efficient site coordination.",
+      "drawings": [
+        "/uploads/1785870549658_12.png",
+        "/uploads/1785870549525_9.png",
+        "/uploads/1785870549567_10.png",
+        "/uploads/1785870549623_11.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 6,
+      "createdAt": "2026-08-04T19:09:29.167Z",
+      "updatedAt": "2026-08-04T19:09:29.167Z"
+    },
+    {
+      "id": "proj_1785870817922",
+      "title": "GOOGLE BAY VIEW ",
+      "slug": "google-bay-view",
+      "coverImage": "/uploads/1785870674730_MODLEING.jpg",
+      "images": [
+        "/uploads/1785870803994_13.png"
+      ],
+      "description": "Developed a parametric roof model using Rhino and Grasshopper, creating complex freeform geometry through algorithm-driven workflows for accurate BIM-ready design.",
+      "details": {
+        "location": "Mountain View, California",
+        "year": "2026",
+        "client": "",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Commercial",
+        "area": ""
+      },
+      "concept": "Designed a lightweight tensile-inspired roof using parametric principles, enabling optimized panelization, structural efficiency, and seamless integration of architectural and structural systems.",
+      "process": "Built parametric definitions in Grasshopper.\nControlled surface curvature, grid logic, and panelization.\nOptimized geometry using NURBS and subdivision modeling.\nGenerated BIM-ready 3D models for visualization and coordination.",
+      "materials": [],
+      "journey": "Refined the roof geometry through iterative parametric modeling, validated panel layouts, and produced coordinated digital models suitable for structural detailing and fabrication workflows.",
+      "drawings": [
+        "/uploads/1785870811188_15.png",
+        "/uploads/1785870811144_14.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 7,
+      "createdAt": "2026-08-04T19:13:37.922Z",
+      "updatedAt": "2026-08-04T19:13:37.922Z"
+    },
+    {
+      "id": "proj_1785871282677",
+      "title": "NSE Hospital ",
+      "slug": "nse-hospital",
+      "coverImage": "/uploads/1785871024016_NSE.png",
+      "images": [
+        "/uploads/1785871258684_16.png"
+      ],
+      "description": "A contemporary multi-speciality hospital designed with a patient-centric approach, integrating a dynamic façade, efficient clinical planning, and sustainable architectural strategies. The project emphasizes functionality, daylight optimization, and a distinctive visual identity.",
+      "details": {
+        "location": "",
+        "year": "2026",
+        "client": "",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Hospitality",
+        "area": ""
+      },
+      "concept": "The design is defined by a flowing perforated façade inspired by healing and movement, creating a recognizable architectural landmark. The massing separates public and clinical functions while improving solar shading, privacy, and energy efficiency. A central planning strategy ensures smooth circulation, operational efficiency, and user comfort.",
+      "process": "Developed the hospital using Rhino with advanced NURBS surface modeling for the parametric façade. Prepared detailed floor plans, elevations, and sections while coordinating façade geometry with the structural grid. Optimized façade articulation, spatial organization, and construction feasibility through iterative digital modeling.",
+      "materials": [],
+      "journey": "The project involved façade surface generation, trimming and panel optimization, structural alignment, detailed documentation, and model refinement for coordination. Emphasis was placed on clean geometry, constructability, accurate detailing, and BIM-ready outputs.",
+      "drawings": [
+        "/uploads/1785871268171_18.png",
+        "/uploads/1785871268122_17.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 8,
+      "createdAt": "2026-08-04T19:21:22.677Z",
+      "updatedAt": "2026-08-04T19:24:56.562Z"
+    },
+    {
+      "id": "proj_1785871453035",
+      "title": "Site based environmental analysis",
+      "slug": "site-based-environmental-analysis",
+      "coverImage": "/uploads/1785871354185_19.png",
+      "images": [
+        "/uploads/1785871354185_19.png"
+      ],
+      "description": "A site-responsive environmental analysis project developed using Rhino and Grasshopper to evaluate solar radiation, daylight, shading, sun path, massing efficiency, and environmental performance for data-driven architectural decision-making.",
+      "details": {
+        "location": "",
+        "year": "2026",
+        "client": "",
+        "siteArea": "",
+        "builtArea": "",
+        "status": "Completed",
+        "buildingType": "Commercial",
+        "area": ""
+      },
+      "concept": "The project integrates parametric design with environmental simulations to optimize building orientation, façade performance, and massing. Computational workflows informed sustainable design strategies by minimizing heat gain, improving daylight availability, and enhancing overall environmental responsiveness.",
+      "process": "Developed a parametric Rhino model and utilized Grasshopper plugins including Honeybee and LunchBox to perform solar radiation, sun path, façade optimization, GFA analysis, shading, and site-response simulations. Multiple design iterations were evaluated using performance data to refine geometry and environmental efficiency.",
+      "materials": [],
+      "journey": "Established the site model, generated parametric massing, conducted environmental simulations, analyzed radiation maps and solar exposure, optimized façade geometry, and documented performance outputs to support sustainable design development and future BIM integration.",
+      "drawings": [
+        "/uploads/1785871447962_21.png",
+        "/uploads/1785871447844_20.png"
+      ],
+      "pdfUrl": "",
+      "featured": true,
+      "published": true,
+      "order": 9,
+      "createdAt": "2026-08-04T19:24:13.035Z",
+      "updatedAt": "2026-08-04T19:24:19.599Z"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art_1",
+      "title": "The Poetry of Raw Concrete",
+      "slug": "the-poetry-of-raw-concrete",
+      "coverImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
+      "content": "<p>Architectural concrete is often misunderstood as cold and unyielding. However, when treated with the care of an artisan, it becomes a canvas for light and texture. By using rough, aged cedar boards to form our walls, we transfer the history of the timber onto the stone. The concrete captures the knots, grain, and seams of the wood, creating a warm, organic concrete envelope that changes tone with the humidity and angle of the sun.</p><p>In <em>The Monolith House</em>, we observed how the concrete walls absorb the golden sunset, diffusing a soft ambient warmth that feels closer to ancient stone blocks than industrial panels. This materiality teaches us that the key to modern architecture is not the abandonment of history, but the permanent capturing of it in our structures.</p>",
+      "tags": [
+        "Materials",
+        "Brutalism",
+        "Tactility"
+      ],
+      "readTime": "4 mins",
+      "published": true,
+      "publishedAt": "2026-08-04T13:56:48.745Z"
+    },
+    {
+      "id": "art_2",
+      "title": "Designing with Void: The Silent Spaces",
+      "slug": "designing-with-void",
+      "coverImage": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80",
+      "content": "<p>We often define architecture by its solids—the walls, columns, and slabs that delineate space. Yet the true medium of architecture is the void, the negative space where human life actually unfolds. When we design a house, we are not building walls; we are carving voids.</p><p>By intentionally introducing courtyard voids, light wells, and double-height volumes, we create spaces of silence and pause. These moments of empty space allow the mind to settle and notice the subtle shifts of daylight, the rustle of wind, or the sound of water. In our busy cities, the luxury of space is not in square footage, but in the emptiness we choose to leave untouched.</p>",
+      "tags": [
+        "Philosophy",
+        "Space",
+        "Minimalism"
+      ],
+      "readTime": "6 mins",
+      "published": true,
+      "publishedAt": "2026-08-04T13:56:48.745Z"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp_1",
+      "company": "Make My House",
+      "role": "Senior Architect",
+      "duration": "2022 - Present",
+      "description": "Leading the design and development of premium residential, commercial, and institutional projects from concept to execution. Responsible for architectural planning, client coordination, construction documentation, and multidisciplinary collaboration.",
+      "awards": [
+        "Architectural Digest AD100",
+        "Gold Medal for Sustainable Residential Design 2025"
+      ],
+      "order": 1,
+      "updatedAt": "2026-08-04T22:30:02.749Z"
+    },
+    {
+      "id": "exp_2",
+      "company": "TechnoStruct Academy",
+      "role": "BIM Architecture Intern",
+      "duration": "2025 - 2026",
+      "description": "Completed postgraduate BIM training with hands-on experience in multidisciplinary coordination and digital project delivery.",
+      "awards": [
+        "BIM Postgraduate Certification"
+      ],
+      "order": 2,
+      "updatedAt": "2026-08-04T22:33:03.278Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk_1",
+      "category": "Core Practice",
+      "items": [
+        "Architectural Design",
+        "Site Analysis",
+        "Commercial Architecture",
+        "Residential Architecture",
+        "Landscape Planning",
+        "Sustainable & Passive Design"
+      ],
+      "order": 1,
+      "updatedAt": "2026-08-04T22:24:39.990Z"
+    },
+    {
+      "id": "sk_2",
+      "category": "BIM & Visualization",
+      "items": [
+        "Autodesk Revit",
+        "McNeel Rhino 3D",
+        "Grasshopper (Parametric)",
+        "AutoCAD",
+        "V-Ray Renderer",
+        "Enscape",
+        "Lumion",
+        "Bexel Manager (4D/5D BIM)",
+        "BIM 360"
+      ],
+      "order": 2,
+      "updatedAt": "2026-08-04T22:25:46.430Z"
+    },
+    {
+      "id": "sk_3",
+      "category": "Creative Tools",
+      "items": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Physical Model Crafting",
+        "Geotechnical Site Mapping"
+      ],
+      "order": 3
+    },
+    {
+      "id": "sk_1785882150772",
+      "category": "Project Management & Delivery",
+      "items": [
+        "Client Coordination",
+        "Consultant Coordination",
+        "Project Planning",
+        "Microsoft Project",
+        "Material Selection",
+        "Site Coordination",
+        "Team Collaboration"
+      ],
+      "order": 4,
+      "createdAt": "2026-08-04T22:22:30.772Z",
+      "updatedAt": "2026-08-04T22:22:30.772Z"
+    }
+  ],
+  "settings": {
+    "id": "set_1",
+    "key": "site_settings",
+    "heroImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80",
+    "heroTitle": "Creating Meaningful Architecture Through Design, Strategy & BIM.",
+    "heroSubtitle": "Architect with 4+ years of experience delivering residential, commercial and institutional projects through thoughtful design, technical precision and BIM-driven workflows.",
+    "introText": "\"Every project tells a story\"my role is to shape it with clarity, purpose and precision.",
+    "aboutText": "I am an Architect with over four years of professional experience in residential, commercial and institutional projects, specializing in architectural planning, design development and BIM-based project delivery.Alongside conventional architectural practice, I have developed expertise in Building Information Modelling (BIM), working with Revit, Navisworks, Rhino, Grasshopper and digital coordination workflows to improve collaboration, accuracy and project efficiency.",
+    "aboutImage": "/uploads/1785877497213_sarmishtha.jpeg",
+    "philosophyTitle": "An Architecture of Enduring Resonance",
+    "philosophyText": "Our philosophy centers on three core principles: context, materiality, and human experience. We do not impose forms; we listen to the landscape, the historical footprint, and the tectonic opportunities of the site. True sustainability is building structures that are loved and constructed to endure for generations.",
+    "philosophyImage": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80",
+    "philosophySections": [
+      {
+        "id": "phil_1",
+        "title": "Respect for Context",
+        "text": "Every building belongs to a specific geography, culture, and climate. Our designs emerge from deep site analysis, mapping the angles of the sun, local wind directions, and surrounding building heights to create structures that feel organically integrated.",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
+      },
+      {
+        "id": "phil_2",
+        "title": "Tectonic Materiality",
+        "text": "We believe in honest materials—concrete that looks like concrete, timber that smells of the forest, and steel that expresses structural strength. By detailing materials carefully, we invite touch and allow the building to age with beauty.",
+        "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80"
+      }
+    ],
+    "contactEmail": "sarmishthachauhan12@gmail.com",
+    "contactPhone": "+91 9165754090",
+    "contactAddress": "",
+    "contactMapUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2795.3486793132717!2d-122.6847846!3d45.5234502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54950a042125efdf%3A0x7d6a5c1dfa149f8!2sPortland%20Pearl%20District!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+    "socials": {
+      "instagram": "https://instagram.com/sarmishtha_singh",
+      "linkedin": "https://www.linkedin.com/in/ar-sarmishtha-singh-chauhan-719881222/",
+      "behance": "https://behance.net/sarmishtha_singh",
+      "website": "https://sarmishthasingh.com"
+    },
+    "resumePdfUrl": "",
+    "portfolioPdfUrl": "/uploads/1785883496000_portfolio_final.pdf",
+    "updatedAt": "2026-08-04T22:45:35.402Z",
+    "experienceImage": "/uploads/1785879124273_WhatsApp_Image_2026-08-05_at_1.53.24_AM.jpeg",
+    "skillsImage": "/uploads/1785877940003_WhatsApp_Image_2026-08-05_at_2.13.03_AM.jpeg"
+  }
+}

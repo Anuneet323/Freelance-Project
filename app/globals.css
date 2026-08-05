@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+:root {
+  --background: #f6efe3;
+  --background-deep: #eadcc8;
+  --foreground: #15110f;
+  --border-color: rgba(21, 17, 15, 0.15);
+  --card-bg: rgba(255, 250, 241, 0.85);
+  --muted: #2f251e; /* Extremely dark warm charcoal for maximum visibility contrast */
+  --accent: #964d34; /* Terracotta */
+  
+  --ink: var(--foreground);
+  --paper: var(--background);
+  
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111a23; /* Night Blue-Black */
+    --background-deep: #0b1117;
+    --foreground: #f6efe3;
+    --border-color: rgba(246, 239, 227, 0.18);
+    --card-bg: rgba(23, 37, 50, 0.85);
+    --muted: #a39589;
+    --accent: #d7ae6d; /* Sand Gold */
+    --ink: var(--foreground);
+    --paper: var(--background);
+  }
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border-color);
+  --color-card: var(--card-bg);
+  --color-muted-foreground: var(--muted);
+  --color-accent: var(--accent);
+  
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+::-moz-selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted);
+}
+
+/* Luxury Magazine Background Textures */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+  /* Soft ambient lighting gradients */
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(215, 174, 109, 0.28), transparent 27%),
+    radial-gradient(circle at 88% 8%, rgba(31, 83, 98, 0.15), transparent 30%),
+    radial-gradient(circle at 48% 110%, rgba(150, 77, 52, 0.12), transparent 34%),
+    linear-gradient(135deg, var(--background), var(--background-deep));
+  background-attachment: fixed;
+}
+
+/* Repeating Tectonic Blueprint Grids */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--border-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border-color) 1px, transparent 1px),
+    linear-gradient(26.57deg, transparent 49.6%, rgba(150, 77, 52, 0.1) 49.6% 50.4%, transparent 50.4%);
+  background-size: 72px 72px, 72px 72px, 144px 288px;
+}
+
+/* Premium Fine Grain Grain-Noise Texture */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.14;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.45'/%3E%3C/svg%3E");
+}
+
+/* Base resets & typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+/* Rich Text Content Styling */
+.prose {
+  line-height: 1.8;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  color: var(--foreground);
+}
+
+.prose p {
+  margin-bottom: 1.75em;
+  font-weight: 300;
+}
+
+.prose h2 {
+  font-size: 2.25rem;
+  margin-top: 2em;
+  margin-bottom: 0.8em;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.prose h3 {
+  font-size: 1.65rem;
+  margin-top: 1.5em;
+  margin-bottom: 0.6em;
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+.prose blockquote {
+  border-left: 2px solid var(--accent);
+  padding-left: 1.5em;
+  font-style: italic;
+  margin: 2em 0;
+  font-size: 1.25rem;
+  color: var(--muted);
+}
+
+.prose img {
+  margin: 3em 0;
+  border-radius: 12px;
+  width: 100%;
+  border: 1px solid var(--border-color);
+}
