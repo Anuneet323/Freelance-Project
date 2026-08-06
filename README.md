@@ -1,36 +1,253 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Architect Portfolio Website
 
-## Getting Started
+A modern, full-stack portfolio platform built for a professional architect to showcase architectural projects, design philosophy, publications, experience, and downloadable documents. The platform includes a secure admin dashboard that allows all website content to be managed without modifying the source code.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+### Public Website
+
+* Modern editorial-style homepage
+* Responsive design for desktop, tablet, and mobile
+* Dynamic architectural project showcase
+* Individual project pages with image galleries
+* Design philosophy section
+* Writing & publications section
+* Experience timeline
+* Skills section
+* Embedded Portfolio PDF with download option
+* Embedded Resume PDF with download option
+* Contact page with social links and contact form
+* Smooth scrolling and page transitions
+* SEO-friendly architecture
+
+### Admin Dashboard
+
+* Secure admin authentication
+* Dashboard overview
+* Create, edit, and delete projects
+* Upload project images
+* Manage homepage content
+* Update design philosophy
+* Publish and edit writings
+* Manage experience timeline
+* Update skills
+* Upload and replace portfolio PDF
+* Upload and replace resume PDF
+* Update contact information and social links
+* Media management through Cloudinary
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* GSAP
+* Lenis Smooth Scroll
+* Shadcn UI
+
+### Backend
+
+* Next.js API Routes / Server Actions
+* MongoDB
+* Mongoose
+
+### Authentication
+
+* NextAuth / Auth.js
+
+### Storage
+
+* Cloudinary
+
+### Deployment
+
+* Vercel
+* MongoDB Atlas
+
+---
+
+## 📁 Project Structure
+
+```
+app/
+components/
+features/
+actions/
+lib/
+hooks/
+models/
+schemas/
+services/
+types/
+utils/
+public/
+styles/
+middleware.ts
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/your-username/architect-portfolio.git
+```
+
+```bash
+cd architect-portfolio
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Configure Environment Variables
+
+Create a `.env.local` file and add the required environment variables.
+
+```
+NEXTAUTH_SECRET=
+
+NEXTAUTH_URL=
+
+MONGODB_URI=
+
+CLOUDINARY_CLOUD_NAME=
+
+CLOUDINARY_API_KEY=
+
+CLOUDINARY_API_SECRET=
+```
+
+---
+
+## Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application will start at
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Build Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Start production server
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm start
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Modules
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Public Pages
+
+* Home
+* Projects
+* Project Details
+* Philosophy
+* Writing
+* Experience
+* Skills
+* Portfolio
+* Resume
+* Contact
+
+### Dashboard
+
+* Dashboard
+* Projects
+* Homepage
+* Philosophy
+* Writing
+* Experience
+* Skills
+* Portfolio
+* Resume
+* Contact
+* Media Library
+* Settings
+
+---
+
+## Key Features
+
+* Dynamic project management
+* Unlimited image uploads
+* Portfolio PDF upload and download
+* Resume upload and download
+* Rich content management
+* Responsive image gallery
+* Smooth animations
+* Lazy loading
+* Optimized performance
+* Secure admin routes
+* Search engine optimized
+* Accessibility focused
+* Production-ready architecture
+
+---
+
+## Future Enhancements
+
+* Multi-language support
+* Dark mode
+* Awards & Recognition section
+* Testimonials
+* Project filtering
+* Advanced analytics dashboard
+* Email newsletter integration
+* Appointment booking
+* Interactive project map
+
+---
+
+## Deployment
+
+This project is designed to be deployed on **Vercel** with:
+
+* MongoDB Atlas
+* Cloudinary
+* NextAuth/Auth.js
+
+---
+
+## License
+
+This project was developed as a custom freelance solution for a professional architect.
+
+It is intended for portfolio and educational purposes. Redistribution or commercial reuse should comply with the project owner's licensing terms.
+
+---
+
+## Author
+
+Developed by **Anuneet Singh Chauhan**
+
+Full Stack Developer
+
+* GitHub: https://github.com/your-username
+* LinkedIn: https://linkedin.com/in/your-profile
