@@ -85,7 +85,7 @@ lib/
 hooks/
 models/
 schemas/
-service/
+services/
 types/
 utils/
 public/
